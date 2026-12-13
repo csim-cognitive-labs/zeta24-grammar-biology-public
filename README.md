@@ -9,6 +9,8 @@ by AlphaFold.
 This public repository shares the validated part of the work for critical
 review. A private repository holds ongoing experiments.
 
+Preprint: https://doi.org/10.5281/zenodo.25146113
+
 ## Main results (proteins)
 
 - Pilot: 249 proteins, 98,926 residues. Dominant trajectory S→H→S:

@@ -30,6 +30,16 @@ GC/AT states the dynamics adds little beyond composition (AUC 0.726 vs
 
 ## Contents
 
+**English is the primary language of this repository.** French versions are
+kept as secondary material.
+
+- `docs/article_en.md` — detailed publishable article (English, primary)
+- `docs/pedagogical_en.md` — pedagogical explanation (English)
+- `docs/infographics_en.md` — infographic specifications (English)
+- `docs/notebooklm/blog_en.md` — blog article (English)
+- French secondary: `docs/article_communaute.md`,
+  `docs/notebooklm/article_fr_brut.md`, `docs/notebooklm/pedagogique_fr.md`
+
 - `docs/article_communaute.md` — community article (French)
 - `docs/texte_court.md` — short announcement text
 - `docs/hypotheses.md`, `docs/genes_hypotheses.md` — falsifiable hypotheses

@@ -1,0 +1,20 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+protocol.md: OK
+✔ [2/3] Built Grammar
+Build completed successfully.
+'CG.simulation' depends on axioms: [propext]
+'CG.coincidence' depends on axioms: [propext]
+'CG.exactStep' depends on axioms: [propext, Quot.sound]
+'CG.exactWords' depends on axioms: [propext, Quot.sound]
+'CG.necessary' depends on axioms: [propext, Quot.sound]
+'CG.twoInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.obstruction' depends on axioms: [propext, Quot.sound]
+'CG.monoScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.strictScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.finiteCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.networkCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.observedNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+14 theorems audited
+Reproduction PASS

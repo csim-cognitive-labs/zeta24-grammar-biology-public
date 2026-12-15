@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "distinct_tables_same_future": 12480,
+    "same_entry_delayed": 26208,
+    "same_entry_distinct_tables": 130560,
+    "same_entry_distinct_tables_equivalent": 6048,
+    "same_initialized": 512
+  },
+  "distinct_futures": 148,
+  "masked_by_reader": {
+    "(0, 0)": 249024,
+    "(0, 1)": 0,
+    "(1, 0)": 0,
+    "(1, 1)": 249024
+  },
+  "min_one_state": 64,
+  "min_two_states": 192,
+  "shortest_length_zero_means_equivalent": {
+    "0": 13120,
+    "1": 196608,
+    "2": 50688,
+    "3": 1728
+  }
+}

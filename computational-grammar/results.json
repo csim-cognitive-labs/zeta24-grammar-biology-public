@@ -1,0 +1,46 @@
+[
+  {
+    "n": 2,
+    "k": 2,
+    "tables": 16,
+    "single_layer": 14,
+    "obstructed": 2,
+    "hidden_layer_edges": 64,
+    "word_checks": 992,
+    "label_maps": 0,
+    "stable": 0
+  },
+  {
+    "n": 3,
+    "k": 2,
+    "tables": 729,
+    "single_layer": 393,
+    "obstructed": 336,
+    "hidden_layer_edges": 4374,
+    "word_checks": 67797,
+    "label_maps": 5832,
+    "stable": 2808
+  },
+  {
+    "n": 2,
+    "k": 3,
+    "tables": 64,
+    "single_layer": 46,
+    "obstructed": 18,
+    "hidden_layer_edges": 384,
+    "word_checks": 15488,
+    "label_maps": 0,
+    "stable": 0
+  },
+  {
+    "n": 3,
+    "k": 3,
+    "tables": 19683,
+    "single_layer": 4443,
+    "obstructed": 15240,
+    "hidden_layer_edges": 177147,
+    "word_checks": 0,
+    "label_maps": 0,
+    "stable": 0
+  }
+]

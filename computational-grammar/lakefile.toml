@@ -1,0 +1,5 @@
+name = "ComputationalGrammar"
+version = "0.1.0"
+defaultTargets = ["Grammar"]
+[[lean_lib]]
+name = "Grammar"

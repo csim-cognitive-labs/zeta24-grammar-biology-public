@@ -1,0 +1,33 @@
+protocol02.md: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+protocol.md: OK
+Build completed successfully.
+'CG.simulation' depends on axioms: [propext]
+'CG.coincidence' depends on axioms: [propext]
+'CG.exactStep' depends on axioms: [propext, Quot.sound]
+'CG.exactWords' depends on axioms: [propext, Quot.sound]
+'CG.necessary' depends on axioms: [propext, Quot.sound]
+'CG.twoInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.obstruction' depends on axioms: [propext, Quot.sound]
+'CG.monoScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.strictScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.finiteCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.networkCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.observedNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+14 theorems audited
+Reproduction PASS
+'CG.residual' depends on axioms: [propext, Quot.sound]
+'CG.futureStable' depends on axioms: [propext, Quot.sound]
+'CG.exactOfStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.canonicalExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.minimumMemory' depends on axioms: [Quot.sound]
+'CG.separator' does not depend on any axioms
+'CG.cascadeTrace' does not depend on any axioms
+'CG.downstreamWitness' does not depend on any axioms
+'CG.faithfulReader' does not depend on any axioms
+'CG.encodedTrace' does not depend on any axioms
+'CG.mergedMessages' depends on axioms: [propext]
+11 theorems audited
+CG02 reproduction PASS

@@ -1,0 +1,7 @@
+# Cycle 5 · 15 décembre 2026
+
+CG07-T06. Chercher un contre-exemple à la dichotomie 1 ou infini du cycle 4. Une mémoire supplémentaire peut imposer deux choix distincts successifs avant de rejoindre le noyau commun. Prévision, un coût minimal fini supérieur à un devient possible. Explorer des cascades binaires de deux et trois états dans les deux ordres, puis trois et trois si nécessaire. Arrêt au premier témoin, aucune fréquence inférée. Vérifier par distance et budgets successifs. CG07-T07 reste une obligation séparée pour les 65 536 cas.
+
+CG30-T02. Reprendre les 24 permutations silencieuses. Avec seulement deux états distinguables, une lettre devrait suffire car deux lignes d’émission égales rendraient les états indistinguables. Vérifier les deux lettres, puis chercher un délai supérieur à trois états de mémoire. CG28-T02 et CG35-T02. Prouver la composition des signatures de segments et vérifier le coût du raffinement par deux tâches externes sur les 604 groupes. Prévision, certaines classes requièrent quatre sous-classes puisque deux bits peuvent être indépendants.
+
+CG33-T02. Reprendre le retour XOR retardé d’un pas et comparer toutes les traces à la boucle coupée jusqu’à stabilisation des couples d’états. Des effets invisibles au deuxième message devraient apparaître plus tard si les états accessibles changent la sensibilité. Contrôler le premier décompte de 25 600. En cas d’écart, suspendre toute comparaison.

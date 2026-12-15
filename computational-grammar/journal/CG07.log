@@ -1,0 +1,3 @@
+False Counter({'faithful': 32848, 'infinite_witness': 29568, 'resolved_by_1': 3096, 'resolved_by_2': 24})
+True Counter({'faithful': 32848, 'infinite_witness': 29048, 'resolved_by_1': 3400, 'resolved_by_2': 240})
+lost 520

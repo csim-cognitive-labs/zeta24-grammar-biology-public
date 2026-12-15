@@ -1,0 +1,11 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Challenges.transfer' does not depend on any axioms
+'Challenges.hiddenBit' depends on axioms: [propext]
+'Challenges.ambiguousReadout' does not depend on any axioms
+'Challenges.secondReadout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Challenges.noRecovery' does not depend on any axioms
+'Challenges.observed' does not depend on any axioms
+'Challenges.split' depends on axioms: [propext]
+7 theorems audited
+Protocol.md: OK
+H06-H10 reproduction PASS

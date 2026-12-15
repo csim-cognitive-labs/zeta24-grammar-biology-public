@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Causal.sameObservations' does not depend on any axioms
+'Causal.effectDiffers' does not depend on any axioms
+'Causal.noUniversalEstimator' depends on axioms: [Quot.sound]
+'Causal.firstSilent' does not depend on any axioms
+'Causal.delayedWitness' does not depend on any axioms
+5 theorems audited

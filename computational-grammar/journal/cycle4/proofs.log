@@ -1,0 +1,7 @@
+'Delay.exactBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delay.inclusion' depends on axioms: [propext]
+'Delay.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delay.residual' does not depend on any axioms
+'Delay.tailBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delay.eventualDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delay.everyDifference' depends on axioms: [propext, Classical.choice, Quot.sound]

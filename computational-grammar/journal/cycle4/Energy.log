@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Energy.noBudget' depends on axioms: [propext, Quot.sound]
+'Energy.enoughNotSufficient' does not depend on any axioms
+'Energy.silentDespiteWork' depends on axioms: [propext, Quot.sound]
+'Energy.silenceNotDiagnostic' depends on axioms: [propext, Quot.sound]
+'Energy.conditionalDiagnosis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Energy.indistinguishableCosts' depends on axioms: [propext]
+6 theorems audited

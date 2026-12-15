@@ -1,0 +1,21 @@
+{
+  "classes": {
+    "global": 20480,
+    "local_nontrivial": 1808,
+    "local_one_per_length": 10560,
+    "masked": 32688
+  },
+  "missed_at_exactly_three": {
+    "1": 184,
+    "2": 128,
+    "4": 448,
+    "5": 16
+  },
+  "shortest_masked_prefix": {
+    "1": 16384,
+    "2": 13056,
+    "3": 2784,
+    "4": 448,
+    "5": 16
+  }
+}

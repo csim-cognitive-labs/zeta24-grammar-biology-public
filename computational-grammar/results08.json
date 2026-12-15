@@ -1,0 +1,18 @@
+{
+  "connected_by_edge_count": {
+    "5": 81,
+    "6": 78,
+    "7": 36,
+    "8": 9,
+    "9": 1
+  },
+  "joint": {
+    "both_solo": 6400,
+    "collision_1": 16384,
+    "collision_2": 11520,
+    "collision_3": 1696,
+    "collision_4": 128,
+    "joint_only": 1248,
+    "one_solo": 28160
+  }
+}

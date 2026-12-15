@@ -1,0 +1,9 @@
+'Witness.check' does not depend on any axioms
+'Witness.invariant' depends on axioms: [propext, Quot.sound]
+'Witness.lower' depends on axioms: [propext, Quot.sound]
+'Witness.upper' does not depend on any axioms
+'Witness.assoc' depends on axioms: [propext, Quot.sound]
+'Witness.congr' depends on axioms: [Quot.sound]
+'Witness.liveFromLoop' depends on axioms: [propext, Quot.sound]
+'Witness.extendPath' depends on axioms: [propext, Quot.sound]
+'Witness.unlimited' depends on axioms: [propext, Quot.sound]

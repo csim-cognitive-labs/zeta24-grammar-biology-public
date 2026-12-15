@@ -63,3 +63,16 @@ by controls, plus its Lean formalization.
 Critical replication is welcome, including negative results.
 
 *Charles Similia — Zeta24 / Grammar Biology, December 2026.*
+
+## Evidence registry and two-entity replication (2026-12-15)
+
+- `docs/evidence_registry_en.md` — claim-by-claim status: replicated,
+  preliminary, boundary or open, with report links.
+- Two entities, pre-registered replication v2: 627 fresh capped biological
+  assemblies, junction enrichment M1 +0.0277 vs controls 5.5-9.4x lower,
+  door-to-door M2 +0.0041, partner profiles M4 +0.0650. Ordinary-sized
+  heterocomplexes only; pair predictor, causal and virus-host claims not
+  established.
+- Break point titration: no threshold or ceiling, near-linear erosion.
+- Genes PSI: global exon inclusion R2 +0.0236, preliminary, no tissue
+  specificity.

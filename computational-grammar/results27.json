@@ -1,0 +1,168 @@
+{
+  "CG01": {
+    "direct": 230,
+    "masks": 512
+  },
+  "CG02": {
+    "merged": 64,
+    "total": 256
+  },
+  "CG03": {
+    "savings": {
+      "0": 68,
+      "1": 252,
+      "2": 174,
+      "3": 18
+    }
+  },
+  "CG04": {
+    "free_offsets": {
+      "0": 205,
+      "1": 168,
+      "2": 93,
+      "3": 36,
+      "4": 9,
+      "5": 1
+    }
+  },
+  "CG05": {
+    "reachable_to_minimal": {
+      "1->1": 6144,
+      "2->1": 13568,
+      "2->2": 13056,
+      "3->1": 3400,
+      "3->2": 5752,
+      "3->3": 5696,
+      "4->1": 3032,
+      "4->2": 4904,
+      "4->3": 2448,
+      "4->4": 7536
+    }
+  },
+  "CG06": {
+    "last_sufficient": 4
+  },
+  "CG07": {
+    "classes": {
+      "faithful": 32848,
+      "infinite_witness": 29568,
+      "resolved_by_1": 3096,
+      "resolved_by_2": 24
+    }
+  },
+  "CG08": {
+    "neither_solo_but_joint": 1248
+  },
+  "CG09": {
+    "reception": {
+      "empty_sender": 16,
+      "full": 65,
+      "none": 65,
+      "partial": 110
+    }
+  },
+  "CG10": {
+    "by_sender_payload": {
+      "00": 12,
+      "01": 2,
+      "10": 2
+    }
+  },
+  "CG11": {
+    "direct": 14,
+    "masks": 16
+  },
+  "CG12": {
+    "feasible": 716,
+    "total": 1296
+  },
+  "CG13": {
+    "directions": {
+      "0": 168,
+      "1": 56,
+      "2": 32
+    }
+  },
+  "CG14": {
+    "future_classes": 148,
+    "groups": 40,
+    "split": 36
+  },
+  "CG15": {
+    "specialized": 192,
+    "total": 256
+  },
+  "CG16": {
+    "hidden": 64,
+    "visible": 128
+  },
+  "CG17": {
+    "history_matters": 144,
+    "total": 256
+  },
+  "CG18": {
+    "group_sizes": {
+      "16": 16
+    }
+  },
+  "CG19": {
+    "switch": {
+      "identical_rules": 128,
+      "immediate": 256,
+      "other_letter": 128
+    }
+  },
+  "CG20": {
+    "distinct_lengths": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "CG21": {
+    "context_input": {
+      "00": 2,
+      "01": 2,
+      "10": 2,
+      "11": 10
+    }
+  },
+  "CG22": {
+    "changed": 256,
+    "silent": 512
+  },
+  "CG23": {
+    "silences": {
+      "recognized_blocked": 256,
+      "unrecognized": 512
+    }
+  },
+  "CG24": {
+    "joint": 24,
+    "total": 256
+  },
+  "CG25": {
+    "distinct_future": 192,
+    "silent_changed": 256
+  },
+  "CG26": {
+    "total": 4,
+    "variable": 3
+  },
+  "CG27": {
+    "direct_tables": 16,
+    "factorizations_per_table": {
+      "1": 1,
+      "3": 4,
+      "9": 6,
+      "27": 4,
+      "81": 1
+    }
+  }
+}

@@ -1,0 +1,77 @@
+Plan27.md: OK
+protocol08.md: OK
+protocol07.md: OK
+protocol02.md: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+protocol.md: OK
+Build completed successfully.
+'CG.simulation' depends on axioms: [propext]
+'CG.coincidence' depends on axioms: [propext]
+'CG.exactStep' depends on axioms: [propext, Quot.sound]
+'CG.exactWords' depends on axioms: [propext, Quot.sound]
+'CG.necessary' depends on axioms: [propext, Quot.sound]
+'CG.twoInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.obstruction' depends on axioms: [propext, Quot.sound]
+'CG.monoScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.strictScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.finiteCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.networkCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.observedNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+14 theorems audited
+Reproduction PASS
+'CG.residual' depends on axioms: [propext, Quot.sound]
+'CG.futureStable' depends on axioms: [propext, Quot.sound]
+'CG.exactOfStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.canonicalExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.minimumMemory' depends on axioms: [Quot.sound]
+'CG.separator' does not depend on any axioms
+'CG.cascadeTrace' does not depend on any axioms
+'CG.downstreamWitness' does not depend on any axioms
+'CG.faithfulReader' does not depend on any axioms
+'CG.encodedTrace' does not depend on any axioms
+'CG.mergedMessages' depends on axioms: [propext]
+11 theorems audited
+CG02 reproduction PASS
+'CG.pointBudget' depends on axioms: [propext, Quot.sound]
+'CG.pointLower' depends on axioms: [propext, Quot.sound]
+'CG.pointAttain' depends on axioms: [propext]
+'CG.additiveGauge' depends on axioms: [propext, Quot.sound]
+'CG.anchoredUnique' depends on axioms: [propext, Quot.sound]
+'CG.thresholdAmbiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.cascadeAssoc' depends on axioms: [propext]
+'CG.knownCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.localReader' does not depend on any axioms
+'CG.crossReconstruction' depends on axioms: [propext, Quot.sound]
+'CG.pointOptimal' depends on axioms: [propext, Quot.sound]
+'CG.anchoredThresholdCollision' depends on axioms: [propext]
+12 theorems audited
+CG07 reproduction PASS
+'CG.faithNext' depends on axioms: [propext]
+'CG.onlineCriterion' depends on axioms: [propext]
+'CG.jointCriterion' depends on axioms: [propext, Quot.sound]
+'CG.parallelTrace' does not depend on any axioms
+'CG.partialScores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.complementary' depends on axioms: [propext, Quot.sound]
+6 theorems audited
+CG08 reproduction PASS
+'CG.trimmed' depends on axioms: [propext, Quot.sound]
+'CG.fixedCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.survives' depends on axioms: [propext, Quot.sound]
+'CG.perpetual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.componentFreedom' depends on axioms: [propext, Quot.sound]
+'CG.admissible' depends on axioms: [Classical.choice]
+'CG.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.traceSize' depends on axioms: [propext]
+'CG.unboundedLengths' depends on axioms: [propext]
+'CG.latentChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CG.contextFree' does not depend on any axioms
+'CG.gateAmbiguity' depends on axioms: [propext, Quot.sound]
+'CG.walkShorter' does not depend on any axioms
+'CG.coreStep' does not depend on any axioms
+'CG.walkCore' depends on axioms: [propext, Quot.sound]
+'CG.finiteHorizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+16 theorems audited
+512 direct or crossing certificates verified
+CG01-27 reproduction PASS
